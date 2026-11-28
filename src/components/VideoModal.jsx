@@ -29,18 +29,18 @@ export function VideoModal({ work, onClose }) {
         animate={{ opacity: 1, transform: 'scale(1)' }}
         transition={{ duration: 0.24, ease: [0.23, 1, 0.32, 1] }}
         onClick={(e) => e.stopPropagation()}
-        className="relative flex w-full max-w-md flex-col gap-4 rounded-2xl bg-[#181818] border border-[#272727] p-3"
+        className="relative flex w-full max-w-md flex-col gap-4 rounded-2xl bg-[#090F0A] border border-[#1D3322] p-3"
       >
         <div className="flex items-center justify-between px-2 pt-1">
           <div>
-            <p className="font-mono-tech text-xs text-[#9B9B9B]">{work.client}</p>
+            <p className="font-mono-tech text-xs text-[#4ADE80]">{work.client}</p>
             <h3 className="text-base font-semibold text-[#FFFFFF]">{work.title}</h3>
           </div>
           <button
             type="button"
             onClick={onClose}
             aria-label="Close video player"
-            className="btn-tactile flex h-8 w-8 items-center justify-center rounded-lg bg-[#272727] text-[#FFFFFF] hover:bg-[#313131] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#FFFFFF]"
+            className="btn-tactile flex h-8 w-8 items-center justify-center rounded-lg bg-[#162218] border border-[#1D3322] text-[#FFFFFF] hover:bg-[#1F3323] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#4ADE80]"
           >
             <X size={16} weight="bold" />
           </button>
