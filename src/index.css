@@ -1,0 +1,62 @@
+@import "tailwindcss";
+
+:root {
+  --ease-base: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-out: cubic-bezier(0.23, 1, 0.32, 1);
+  --ease-drawer: cubic-bezier(0.32, 0.72, 0, 1);
+  font-family: 'Geist', sans-serif;
+}
+
+.font-mono-tech {
+  font-family: 'Geist Mono', monospace;
+}
+
+html {
+  scroll-behavior: smooth;
+  background-color: #000000;
+  color: #ffffff;
+}
+
+.text-balance {
+  text-wrap: balance;
+}
+
+.text-pretty {
+  text-wrap: pretty;
+}
+
+.hero-headline-gradient {
+  background-image: linear-gradient(90deg, #ffffff 0%, #9b9b9b 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .card-hover {
+    transition: transform 300ms var(--ease-base), border-color 300ms var(--ease-base);
+  }
+  .card-hover:hover {
+    transform: translateY(-2px);
+    border-color: #313131;
+  }
+}
+
+.btn-tactile {
+  transition: transform 160ms var(--ease-out), background-color 240ms var(--ease-out), color 240ms var(--ease-out);
+}
+
+.btn-tactile:active {
+  transform: scale(0.97);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
